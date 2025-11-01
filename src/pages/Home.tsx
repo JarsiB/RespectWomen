@@ -147,7 +147,7 @@
 
 import React, { useState,useEffect } from "react";
 import { ArrowLeft, } from "lucide-react";
-
+import logo from "@/assets/rw.jpg";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { BookOpen } from "lucide-react";
@@ -1484,9 +1484,9 @@ const Home = () => {
             {/* Left side image */}
             <div className="md:w-1/2" data-aos="fade-right">
               <img
-                src="https://i.pinimg.com/originals/fd/37/be/fd37be63c91e085e36fa5ec44319459a.jpg"
+                src={logo}
                 alt="Empower Women"
-                className="rounded-2xl shadow-lg w-full h-[550px] object-cover object-center"
+                className="rounded-2xl shadow-lg w-full h-[550px] object-contain object-center"
               />
             </div>
 
