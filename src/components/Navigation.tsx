@@ -135,55 +135,35 @@ const Navigation = () => {
   }, []);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/100 backdrop-blur-sm border-b border-gray-200 p-1">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/100 backdrop-blur-sm border-b border-gray-200 p-3">
       <div className="container mx-auto px-4">
+        {/* Increased navbar height to give breathing room */}
         <div className="flex items-center justify-between h-28">
-          {/* Logos Section */}
-          <div className="flex items-center gap-4">
+          {/* Logo Section */}
+          <Link
+            to="/"
+            className="flex flex-col items-center justify-center no-underline text-inherit leading-tight"
+          >
             {/* Main Logo */}
-            <Link
-              to="/"
-              className="flex flex-col items-center no-underline text-inherit"
-            >
-              <img
-                src={logo} // Logo1
-                alt="Respect Women Logo"
-                className="h-20 md:h-20 w-auto"
-                data-aos="zoom-in"
-              />
-              <span
-                className="mt-1 text-sm md:text-base font-semibold text-gray-800"
-                data-aos="fade-up"
-              >
-                # CELEBRATING HER
-              </span>
-            </Link>
+            <img
+              src={logo}
+              alt="Respect Women Logo"
+              className="h-16 md:h-18 w-auto mt-"
+              data-aos="zoom-in"
+            />
 
-            {/* Initiative By Logo + Text */}
-            {/* <Link
-              to="/initiative"
-              className="flex flex-col items-center no-underline text-inherit mt-"
+            {/* #CELEBRATING HER */}
+            <span
+              className="text-xs md:text-sm font-semibold text-gray-800"
+              data-aos="fade-up"
             >
+              # CELEBRATING HER
+            </span>
+
+            {/* Initiative By + Logo */}
+            <div className="flex items-center justify-center gap-2 mt-">
               <span
-                className="text-sm md:text-xl font-semibold text-gray-800"
-                data-aos="fade-up"
-              >
-                Initiative By
-              </span>
-              <img
-                src="https://housing-images.n7net.in/0b8ad14c/c267f2ade9b8ee75ddff2ad5a732e3ad/v0/medium.jpg"
-              
-                alt="Initiative By"
-                className="h-20 w-62 " 
-                data-aos="zoom-in"
-              />
-            </Link> */}
-            <Link
-              to="/initiative"
-              className="flex flex-col items-center no-underline text-inherit"
-            >
-              <span
-                className="block text-base md:text-2xl font-semibold text-gray-800 leading-none"
+                className="text-xs md:text-sm font-semibold text-gray-800 leading-none"
                 data-aos="fade-up"
               >
                 Initiative By
@@ -191,11 +171,11 @@ const Navigation = () => {
               <img
                 src="https://housing-images.n7net.in/0b8ad14c/c267f2ade9b8ee75ddff2ad5a732e3ad/v0/medium.jpg"
                 alt="Initiative By"
-                className="h-20 w-80 mt-0"
+                className="h-14 w-40"
                 data-aos="zoom-in"
               />
-            </Link>
-          </div>
+            </div>
+          </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
@@ -227,24 +207,6 @@ const Navigation = () => {
         </div>
 
         {/* Mobile Menu */}
-        {/* {isOpen && (
-          <div className="lg:hidden pb-4 animate-fade-in flex flex-col space-y-3">
-            {menuItems.map((item) => (
-              <Link
-                key={item.path}
-                to={item.path}
-                onClick={() => setIsOpen(false)}
-                className={`text-lg md:text-xl font-medium no-underline ${
-                  isActive(item.path)
-                    ? "text-[#5A0FC8]"
-                    : "text-gray-800 hover:text-[#5A0FC8]"
-                }`}
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
-        )} */}
         {isOpen && (
           <div className="lg:hidden pb-4 animate-fade-in flex flex-col space-y-3">
             {menuItems.map((item) => (
